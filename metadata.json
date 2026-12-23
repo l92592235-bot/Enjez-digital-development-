@@ -1,0 +1,6 @@
+{
+  "name": "Enjez digital development | منصة المنتجات الرقمية والاشتراكات",
+  "description": "معرض تعريفي متعدد اللغات لتطبيقات Enjez digital development للألعاب والمطاعم والمحاسبة وإدارة الشركات والخدمات والصحة والطلبة والمدارس، مع إنشاء تطبيقات حسب طلب العميل",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
